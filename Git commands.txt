@@ -1,0 +1,131 @@
+
+Class---------1
+
+=================================GIT=========================
+
+----commands-------
+
+#git init . ---------> it is used to track future created files and also 
+						once we run this init command. we get .git directory in hidden 
+#git add <file name>
+
+#git commit -m "message" <file name>
+
+#git status --------------> we can see the file tracking also modifications. if the file is not tracking then enter this command #git add <filename>
+
+#git log -----------> it will show the all history of commits and latest commit will be in first line
+
+#git log --oneline
+
+#git log -3 --oneline -------------> it shows the last 3 lines of 
+
+#git config --global user.name <seshu>
+
+#git config --global user.mail <e-mail>
+
+#git merge main
+
+----------------------------------------------------
+In a vi editor add a file name to ignore.
+vim .gitignore 
+ex <file1>
+:qw!
+gitignore -------> it will be useful when you do not want to track some specific files 
+-----------------------------------------------------
+
+Class ------------2
+--------------------------------------------------------------------
+
+#git rm --cache <filename> ------------- used to unstage the files or untrack files 
+
+#git reset --hard HEAD~1 -------- it is used to delete the latest commit along with changes (commit + change)
+
+#git reset --soft HEAD~1  ----------- it is used to delete only the latest commit (only commit)
+
+#git update -ref -d HEAD -------------- it is used to delete all commits at a time (only commits)
+
+#git relog ------------- it shows the history of where you local head and branhes pointted.
+						it is maily used to recover accidentendly deleted commits or undo mistakes
+
+#git cherry-pick <commit ID>  ---------- it is used to pick a specific commit and it also help us to retrive the deleted commit
+										 copies a specific commit from one branch and applies it to your current branch
+
+#git revite <commit ID>  ------------- this command is used to delete a specific change based on commit ID and  that will create 
+									   a new commit (it delete specific commit data only not commit also create a new commit)
+									
+#git restore <file name> --------- it used to restore file when it is in tracked 
+ 
+ 
+-------------------------------------------GIT-BRANCHES------------------------------------------------------------------------------
+----->Branch is represents an independent like of development.
+----->The Default branch name in Git is master
+----->The git Branch command lets you create, list, rename, and delete branches.
+----->Allows you to work on different features or changes to your code independently, without affecting the main or other branches.
+----->It's a way to organize and manage your code changes, making it easier to collaborate and maintain your project.
+
+  Commands:-
+#git branch--------------------------------used to see list of branches
+
+#git branch <branch-name>-------------------used to create new branch
+
+#git checkout <branch-name>-----------------to switch one branch to another
+
+#git branch -m <old-branch> <new-branch>----to rename a branch name
+
+#git branch -d <branch-name>----------------to delete a branch----(-d)--means only if it has already pushed and merged with remote branch.
+
+#git branch -D <branch-name>----------------to delete a branch forcefully----(-D)--means if we wanted to force the branch to be deleted, even if it hasn't been pushed or merged yet.
+
+#git merge <branch-name>--------------------used in the git version control system to combine changes form one branch
+
+#git cherry-pick <commit_id>----------------in git cherry-pick allows you to take a specif commit form one branch and apply it to another branch. 
+											Its like picking a cherry (commit) from one branch and adding it to another branch
+
+------------------------------------git stash------------------------------------------------------------------------------------------------------------------
+Using the git stash command, developers can temporarily save changes made in the working directory. It allows them to quickly switch contexts when they are not quite
+ready to commit changes. And it allows them to more easily switch between branches.Generally, the stash's meaning is "store something safely in a hidden place. 
+  Commands:-
+#git stash---------------------------------->to deltete the changes permanently
+
+#git stash save "message"------------------->To save the stash along with the message
+
+#git stash apply---------------------------->to get back the data again
+
+#git stash list----------------------------->to get the list of stashes
+
+#git stash clear---------------------------->to clear all stashes
+
+#git stash pop------------------------------>to delete the first latest stash
+
+#git stash drop----------------------------->used to delete the latest stash
+
+#git stash drop stash@{2}------------------->used to delete a particular stash
+
+-------------------------------------------------------------GIT HUB-----------------------------------------
+
+#git clone URL 
+
+#git push origin main
+
+#git push main --all ------- it is used to push all branches commits into git hub
+
+#git remote -v ----------------- it shows the which reposatory you are connected 
+
+#git pull origin main 
+
+#git rebase 
+
+#git tag <"">
+
+#git restore --source=ed7830c -- tanay -------------->it restore the data from previews commit id. and one more thing is if you want the previous data using commit id 
+
+one rule in git is --- PULL before PUSH 
+ssh-connection
+pull = fetch+merge
+merge conflicts 
+
+
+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
+
+github acct -- seshutanay1953
+paaswd----- SeshuTanay@234
